@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Explanation Assignment</title>
+    <title>Uganda Universities and Timetable Assignment</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -17,6 +17,7 @@
             width: 80%;
             max-width: 600px;
             padding: 20px;
+            margin-bottom: 30px;
         }
         img {
             width: 100%;
@@ -24,8 +25,17 @@
             border-bottom: 2px solid #000;
             margin-bottom: 15px;
         }
-        .summary {
-            text-align: left;
+        /* Table Styling */
+        table {
+            width: 100%;
+            max-width: 600px;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 15px;
+            font-weight: bold;
         }
     </style>
 </head>
@@ -33,7 +43,6 @@
 
     <div class="container">
         <img src="pexels-pixabay-247373.jpg" alt="rabbit sitting on grass">
-
         <div class="summary">
             <h1>Image Summary</h1>
             <p>
@@ -44,6 +53,70 @@
             </p>
         </div>
     </div>
+
+    <div class="universities-section">
+        <h2>Universities In Uganda</h2>
+        
+        <ul>
+            <li><u>Kyambogo</u>
+                <ol type="i">
+                    <li>Mechanics</li>
+                    <li>Computing</li>
+                    <li>Social works</li>
+                </ol>
+            </li>
+
+            <li><u>Makerere</u>
+                <ol type="1">
+                    <li>Computing</li>
+                    <li>Medicine
+                        <ul style="list-style-type: square;">
+                            <li>Nursing</li>
+                            <li>Surgery</li>
+                        </ul>
+                    </li>
+                </ol>
+            </li>
+
+            <li><u>Mbarara</u>
+                <ul style="list-style-type: circle;">
+                    <li>Engineering</li>
+                    <li>Science</li>
+                    <li>Technology</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    <br><br> <table>
+        <tr>
+            <th colspan="5">KYU TIMETABLE</th>
+        </tr>
+        <tr>
+            <th>MON</th>
+            <th>TUE</th>
+            <th>WED</th>
+            <th>THUR</th>
+            <th>FRI</th>
+        </tr>
+        
+        <tr>
+            <td colspan="2">BITC</td> <td rowspan="3">BIS</td>  <td>BITC</td>
+            <td rowspan="3">BLIS</td> </tr>
+
+        <tr>
+            <td>BITC</td>
+            <td>BIS</td>
+            <td>BLIS</td>
+        </tr>
+
+        <tr>
+            <td colspan="2">BLIS</td> <td>BIS</td>
+        </tr>
+
+        <tr>
+            <td colspan="5">BREAK</td>
+        </tr>
+    </table>
 
 </body>
 </html>
